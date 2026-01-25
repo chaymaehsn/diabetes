@@ -3,5 +3,10 @@ numpy
 scikit-learn
 fastapi
 uvicorn
+jinja2
+pydantic
+python-multipart
+
+
 
 # pip install -r requirements.txt
